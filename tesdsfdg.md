@@ -1,0 +1,2 @@
+[![GitHub Logo](http://img62.imageshack.us/img62/9222/13494232321346938506pla.jpg)](http://tashkentmama.ru/go.php)
+[![GitHub Logo](http://img62.imageshack.us/img62/9222/13494232321346938506pla.jpg)](http://tashkentmama.ru/go.php)
